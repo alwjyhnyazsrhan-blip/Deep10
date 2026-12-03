@@ -955,7 +955,7 @@ export const WEAPONS_DATA: WeaponItemData[] = [
     icon: '📡',
     image: WEAPON_MEDIA_BOMB_ICON,
     bgImage: WEAPON_MEDIA_BOMB_BG,
-    desc: 'رسالة تفجيرية فتاكة تنقص 45,000 من طاقة كل سفن العدو مع بث رسالة وتثبيتها',
+    desc: 'رسالة تفجيرية تدمر الميناء بالكامل وتنقص 45,000 من طاقة جميع السفن مع تثبيت رسالتك على لوحة الميناء',
   },
   {
     id: 'atomicBomb',
@@ -967,7 +967,7 @@ export const WEAPONS_DATA: WeaponItemData[] = [
     icon: '💣',
     image: WEAPON_ATOMIC_BOMB_ICON,
     bgImage: WEAPON_ATOMIC_BOMB_BG,
-    desc: 'قنبلة الموت الأسود الكاسحة تنقص 70,000 من طاقة جميع سفن الأسطول وتدمرها',
+    desc: 'قنبلة شاملة كاسحة تدمر الميناء بالكامل وتنقص 70,000 من طاقة كافة سفن الأسطول',
   },
   {
     id: 'smallRocket',
@@ -979,7 +979,7 @@ export const WEAPONS_DATA: WeaponItemData[] = [
     icon: '🚀',
     image: WEAPON_SMALL_MISSILE_ICON,
     bgImage: WEAPON_SMALL_MISSILE_BG,
-    desc: 'صاروخ صغير وسريع لتوجيه ضربة مباشرة بضرر 1,000 نقطة',
+    desc: 'صاروخ صغير وسريع لتوجيه ضربة مباشرة لهيكل السفينة المستهدفة بضرر 1,000 نقطة (لا يدمر الميناء)',
   },
   {
     id: 'mediumRocket',
@@ -991,7 +991,7 @@ export const WEAPONS_DATA: WeaponItemData[] = [
     icon: '🚀',
     image: WEAPON_MEDIUM_MISSILE_ICON,
     bgImage: WEAPON_MEDIUM_MISSILE_BG,
-    desc: 'صاروخ متوسط القوة يخترق الدروع ويلحق ضرر 5,000 نقطة',
+    desc: 'صاروخ متوسط القوة يخترق الدروع ويلحق ضرر 5,000 نقطة بهيكل السفينة المستهدفة (لا يدمر الميناء)',
   },
   {
     id: 'largeRocket',
@@ -1003,7 +1003,7 @@ export const WEAPONS_DATA: WeaponItemData[] = [
     icon: '🚀',
     image: WEAPON_LARGE_MISSILE_ICON,
     bgImage: WEAPON_LARGE_MISSILE_BG,
-    desc: 'صاروخ كبير فتاك يوجه ضربة مدمرة بضرر 10,000 نقطة للسفينة المستهدفة',
+    desc: 'صاروخ كبير فتاك يوجه ضربة مدمرة بضرر 10,000 نقطة لهيكل السفينة المستهدفة (لا يدمر الميناء)',
   },
 ];
 export const SHIP_GUARDIAN_ICON = "https://raw.githubusercontent.com/alwjyhnyazsrhan-blip/my-game-assets/refs/heads/main/ship-guardian-cutout.png";
